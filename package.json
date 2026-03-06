@@ -1,0 +1,11 @@
+{
+  "name": "feishu-chatgpt-vercel",
+  "version": "1.0.0",
+  "description": "Feishu ChatGPT Bot for Vercel",
+  "main": "api/event.js",
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.24.0",
+    "axios": "^1.6.0",
+    "openai": "^3.3.0"
+  }
+}
