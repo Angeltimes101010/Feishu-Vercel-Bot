@@ -5,9 +5,9 @@ const { Configuration, OpenAIApi } = require("openai");
 
 // ================= 1. 环境变量与配置 =================
 // 填入你提供的飞书凭证
-const FEISHU_APP_ID = process.env.APPID || "cli_a923845caaf85bd9"; 
-const FEISHU_APP_SECRET = process.env.SECRET || "pZY2qxBHfXNkHgLMCdbyneYvGnahpF6M"; 
-const FEISHU_BOTNAME = process.env.BOTNAME || "虾球"; 
+const FEISHU_APP_ID = process.env.APPID || ""; 
+const FEISHU_APP_SECRET = process.env.SECRET || ""; 
+const FEISHU_BOTNAME = process.env.BOTNAME || ""; 
 const OPENAI_KEY = process.env.KEY ; // OpenAI Key
 const OPENAI_MODEL = process.env.MODEL || "gpt-3.5-turbo"; 
 const OPENAI_MAX_TOKEN = process.env.MAX_TOKEN || 1024; 
